@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  baseUrl: 'https://iot-solutions-development-cargasafe.onrender.com/api/v1',
+  baseUrl: 'https://cargasafe-backend.onrender.com/api/v1',
   iamPath: '/authentication',
   tripsEndpointPath: '/trips',
   deliveryOrdersEndpointPath: '/delivery-orders',
